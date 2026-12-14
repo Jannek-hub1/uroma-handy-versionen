@@ -3,7 +3,7 @@
 Eine ganz einfache Oberfläche für Android-Handys: wenige große Knöpfe statt vieler kleiner Symbole.
 Für Omas und Opas, denen ein normales Smartphone zu viel ist.
 
-**Seit 13. November 2026 in Arbeit · aktuell Version 28 vom 14.12.2026**
+**Seit 13. November 2026 in Arbeit · aktuell Version 29 vom 14.12.2026**
 
 **[Heft „Vorstellung“ ansehen](Uroma-Handy-Vorstellung.pdf)**: was die App kann, wie sie aussieht und für wen sie passt (mit Bildern).
 
@@ -21,6 +21,7 @@ Das Neueste steht oben.
 
 | Version | Datum | Was ist neu |
 |---|---|---|
+| **29** | 14.12.2026 | Kommt ein Foto ins Familienalbum, zeigen das die Startseite und der Sperrbildschirm an. Gelöschte eigene Fotos bleiben auf dem Handy, und die Familie kann sie einzeln zurückholen. |
 | **28** | 14.12.2026 | „Zurück“ sitzt auf jeder Seite unten. Eigene Fotos lassen sich löschen, mit Nachfrage. Für die Kamera gibt es auf Wunsch Frontkamera, Weitwinkel, Zoom und Blitz. |
 | **27** | 14.12.2026 | Das Familienalbum versteht auch die neuen iCloud-Links vom iPhone (ab iOS 27). |
 | **26** | 12.12.2026 | Das Logbuch zeigt die Stärke des Empfangs, damit sich Funklöcher erkennen lassen. |
