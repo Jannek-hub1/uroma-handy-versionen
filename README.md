@@ -3,7 +3,7 @@
 Eine ganz einfache Oberfläche für Android-Handys: wenige große Knöpfe statt vieler kleiner Symbole.
 Für Omas und Opas, denen ein normales Smartphone zu viel ist.
 
-**Seit 13. November 2026 in Arbeit · aktuell Version 31 vom 18.12.2026**
+**Seit 13. November 2026 in Arbeit · aktuell Version 32 vom 18.12.2026**
 
 **[Heft „Vorstellung“ ansehen](Uroma-Handy-Vorstellung.pdf)**: was die App kann, wie sie aussieht und für wen sie passt (mit Bildern).
 
@@ -21,6 +21,7 @@ Das Neueste steht oben.
 
 | Version | Datum | Was ist neu |
 |---|---|---|
+| **32** | 18.12.2026 | NFC-Aufkleber für CDs lassen sich jetzt vorab mit einem anderen Handy beschreiben. Der Name der CD als Text darauf genügt. |
 | **31** | 18.12.2026 | Auf Wunsch spielt das Handy ganze CDs: CD-Hülle mit NFC-Aufkleber ans Handy halten, und die Musik läuft über eine Bluetooth-Box. Die Funktion ist ab Werk ausgeschaltet. |
 | **30** | 15.12.2026 | Andere Familien können das Handy jetzt ohne Computer per QR-Code einrichten und mehr selbst einstellen, etwa Wetter, Radiosender und Schriftgröße. Neu sind eine Lupe sowie kleine Verbesserungen bei Kamera und Fotoalbum. |
 | **29** | 14.12.2026 | Kommt ein Foto ins Familienalbum, zeigen das die Startseite und der Sperrbildschirm an. Gelöschte eigene Fotos bleiben auf dem Handy, und die Familie kann sie einzeln zurückholen. |
