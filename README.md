@@ -3,7 +3,7 @@
 Eine ganz einfache Oberfläche für Android-Handys: wenige große Knöpfe statt vieler kleiner Symbole.
 Für Omas und Opas, denen ein normales Smartphone zu viel ist.
 
-**Seit 13. November 2026 in Arbeit · aktuell Version 34 vom 23.12.2026**
+**Seit 13. November 2026 in Arbeit · aktuell Version 35 vom 23.12.2026**
 
 **[Heft „Vorstellung“ ansehen](Uroma-Handy-Vorstellung.pdf)**: was die App kann, wie sie aussieht und für wen sie passt (mit Bildern).
 
@@ -21,6 +21,7 @@ Das Neueste steht oben.
 
 | Version | Datum | Was ist neu |
 |---|---|---|
+| **35** | 23.12.2026 | Das Logbuch notiert jetzt auch, wodurch ein Telefongespräch beendet wurde. So lässt sich leichter herausfinden, warum ein Gespräch abgebrochen ist. |
 | **34** | 23.12.2026 | Statusmeldungen von WhatsApp machen keinen Ton mehr und erscheinen nicht mehr als Nachricht. Das Logbuch erklärt genauer, wenn das Internet weg war. |
 | **33** | 18.12.2026 | Neue CDs lädt das Handy nachts von selbst, über mobile Daten nur CDs unter 200 MB. Sofort geht es über die Familien-App. |
 | **32** | 18.12.2026 | NFC-Aufkleber für CDs lassen sich jetzt vorab mit einem anderen Handy beschreiben. Der Name der CD als Text darauf genügt. |
